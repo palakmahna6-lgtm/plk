@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tony Cover Gallery - Premium Mobile Covers & Accessories in Insar Market">
+    <title>Tony Cover Gallery | Premium Mobile Accessories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="phone-icon">📱</div>
+            <h2>Tony Cover Gallery</h2>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📱</span>
+                <span class="logo-text">Tony Cover Gallery</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Welcome to <span class="gradient-text">Tony Cover Gallery</span>
+                </h1>
+                <p class="hero-subtitle">Trendy Covers & Mobile Accessories at Best Prices</p>
+                <p class="hero-location">📍 Insar Market, near Krishna Krishna Jewellers</p>
+                <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                    Shop Now
+                    <span class="button-arrow">→</span>
+                </button>
+            </div>
+            <div class="hero-images">
+                <div class="floating-card card-1">
+                    <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=400&h=400&fit=crop" alt="Designer Phone Cover">
+                </div>
+                <div class="floating-card card-2">
+                    <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=400&h=400&fit=crop" alt="Colorful Phone Cover">
+                </div>
+                <div class="floating-card card-3">
+                    <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=400&h=400&fit=crop" alt="Premium Phone Cover">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="gradient-text">Products</span></h2>
+            <p class="section-subtitle">Explore our premium collection</p>
+            
+            <!-- Category Filter -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="designer">Designer Covers</button>
+                <button class="filter-btn" data-category="transparent">Transparent Covers</button>
+                <button class="filter-btn" data-category="rugged">Rugged Covers</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Designer Covers -->
+                <div class="product-card" data-category="designer">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=500&h=500&fit=crop" alt="Floral Designer Cover">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Floral Designer Cover</h3>
+                        <p class="product-price">₹299</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Floral Designer Cover', 299)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="designer">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=500&h=500&fit=crop" alt="Abstract Art Cover">
+                        <div class="product-badge hot">Hot</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Abstract Art Cover</h3>
+                        <p class="product-price">₹349</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Abstract Art Cover', 349)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="designer">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=500&h=500&fit=crop" alt="Marble Pattern Cover">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Marble Pattern Cover</h3>
+                        <p class="product-price">₹329</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Marble Pattern Cover', 329)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Transparent Covers -->
+                <div class="product-card" data-category="transparent">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&h=500&fit=crop" alt="Crystal Clear Cover">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Crystal Clear Cover</h3>
+                        <p class="product-price">₹199</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Crystal Clear Cover', 199)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="transparent">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&h=500&fit=crop" alt="Ultra Slim Transparent">
+                        <div class="product-badge">Bestseller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ultra Slim Transparent</h3>
+                        <p class="product-price">₹249</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Ultra Slim Transparent', 249)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Rugged Covers -->
+                <div class="product-card" data-category="rugged">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=500&h=500&fit=crop" alt="Military Grade Protection">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Military Grade Protection</h3>
+                        <p class="product-price">₹499</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Military Grade Protection', 499)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="rugged">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=500&h=500&fit=crop" alt="Shockproof Armor Case">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Shockproof Armor Case</h3>
+                        <p class="product-price">₹449</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Shockproof Armor Case', 449)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500&h=500&fit=crop" alt="Tempered Glass">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">9H Tempered Glass</h3>
+                        <p class="product-price">₹149</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('9H Tempered Glass', 149)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&h=500&fit=crop" alt="Fast Charger">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fast Charger 33W</h3>
+                        <p class="product-price">₹399</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Fast Charger 33W', 399)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=500&h=500&fit=crop" alt="Wireless Earbuds">
+                        <div class="product-badge hot">Hot</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Earbuds</h3>
+                        <p class="product-price">₹799</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Wireless Earbuds', 799)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1609592019989-2e4b9e4e9f7a?w=500&h=500&fit=crop" alt="Power Bank">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Power Bank 10000mAh</h3>
+                        <p class="product-price">₹899</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Power Bank 10000mAh', 899)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1621330396173-e41b1cafd17f?w=500&h=500&fit=crop" alt="Phone Stand">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Adjustable Phone Stand</h3>
+                        <p class="product-price">₹249</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('Adjustable Phone Stand', 249)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="gradient-text">Gallery</span></h2>
+            <p class="section-subtitle">Explore our trendy collection</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&h=600&fit=crop" alt="Gallery Image 1">
+                    <div class="gallery-overlay">
+                        <span>Designer Covers</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=600&h=600&fit=crop" alt="Gallery Image 2">
+                    <div class="gallery-overlay">
+                        <span>Colorful Patterns</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&h=600&fit=crop" alt="Gallery Image 3">
+                    <div class="gallery-overlay">
+                        <span>Premium Quality</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop" alt="Gallery Image 4">
+                    <div class="gallery-overlay">
+                        <span>Transparent Cases</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=600&h=600&fit=crop" alt="Gallery Image 5">
+                    <div class="gallery-overlay">
+                        <span>Rugged Protection</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&h=600&fit=crop" alt="Gallery Image 6">
+                    <div class="gallery-overlay">
+                        <span>Slim & Stylish</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About <span class="gradient-text">Tony Cover Gallery</span></h2>
+                    <p>Welcome to Tony Cover Gallery, your one-stop destination for premium mobile accessories in Insar Market. Located conveniently near Krishna Krishna Jewellers, we pride ourselves on offering the latest and trendiest mobile covers, tempered glass, chargers, earphones, power banks, and all types of mobile accessories.</p>
+                    <p>With a passion for quality and style, we curate our collection to meet the needs of modern smartphone users who want both protection and aesthetics. Our extensive range includes designer covers, transparent cases, rugged protection, and premium accessories from trusted brands.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <h3>Premium Quality</h3>
+                            <p>Only the best products for your devices</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💰</div>
+                            <h3>Best Prices</h3>
+                            <p>Competitive pricing on all items</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🎨</div>
+                            <h3>Trendy Designs</h3>
+                            <p>Latest styles and patterns</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800&h=800&fit=crop" alt="Tony Cover Gallery Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">Customer <span class="gradient-text">Reviews</span></h2>
+            <p class="section-subtitle">What our customers say about us</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Amazing collection of phone covers! Got a beautiful designer cover for my iPhone. Quality is top-notch and the price was very reasonable."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">R</div>
+                        <div class="reviewer-info">
+                            <h4>Rahul Sharma</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best shop in Insar Market for mobile accessories. The owner is very helpful and has great product knowledge. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">P</div>
+                        <div class="reviewer-info">
+                            <h4>Priya Verma</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Bought tempered glass and a rugged case. Both products are excellent quality. The shop has a wide variety to choose from."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <h4>Amit Patel</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Great experience! Found exactly what I was looking for. The transparent cover is crystal clear and fits perfectly."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <h4>Sneha Gupta</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Excellent service and quality products. The wireless earbuds I bought are working perfectly. Will definitely visit again!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">V</div>
+                        <div class="reviewer-info">
+                            <h4>Vikram Singh</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+            <p class="section-subtitle">Visit us or reach out</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Insar Market, near Krishna Krishna Jewellers</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Mon - Sat: 10:00 AM - 9:00 PM</p>
+                            <p>Sunday: 11:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+                        <span class="whatsapp-icon">💬</span>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.8976!2d75.8577!3d22.7196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQzJzEwLjYiTiA3NcKwNTEnMjcuNyJF!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 20px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tony Cover Gallery</h3>
+                    <p>Your trusted destination for premium mobile accessories in Insar Market.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">Designer Covers</a></li>
+                        <li><a href="#products">Transparent Cases</a></li>
+                        <li><a href="#products">Rugged Protection</a></li>
+                        <li><a href="#products">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Insar Market</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>💬 WhatsApp Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tony Cover Gallery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
